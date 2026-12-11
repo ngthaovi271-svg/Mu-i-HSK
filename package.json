@@ -1,0 +1,14 @@
+{
+  "name": "muoi-hsk",
+  "private": true,
+  "type": "module",
+  "description": "Muội HSK — trang tự học tiếng Trung HSK 1–6 (trang tĩnh, không cần build)",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node tests/smoke.mjs",
+    "audio:check": "node tools/audio/collect_texts.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}

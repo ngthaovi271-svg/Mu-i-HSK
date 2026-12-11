@@ -1,0 +1,5 @@
+node_modules/
+tools/audio/models/
+tools/audio/texts.json
+.DS_Store
+*.wav
